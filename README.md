@@ -6,8 +6,8 @@
   </p>
 
   <p>
-    <code>🎓 Vehicle Engineering · Changzhou Institute of Technology</code>
-    <code>📍 Base in Changzhou, Jiangsu, China</code>
+    <code>🎓 南京大学 · 车辆工程</code>
+    <code>📍 江苏南京</code>
   </p>
 
   <p>
